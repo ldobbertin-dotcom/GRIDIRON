@@ -1,1 +1,31 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRIDIRON</title>
+</head>
+<body>
+  <div id="app">
+    <div id="hud">
+      <div class="brand">GRIDIRON</div>
+      <div id="scoreboard">
+        <div class="team">HOME <span id="homeScore">0</span></div>
+        <div class="game-info">
+          <span id="quarter">1ST</span>
+          <span id="clock">15:00</span>
+          <span id="down">1ST & 10</span>
+        </div>
+        <div class="team">AWAY <span id="awayScore">0</span></div>
+      </div>
+    </div>
+    <div id="instructions">
+      WASD: Move | SPACE: Sprint | Mouse: Look
+    </div>
+    <div id="message">GRIDIRON</div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
+
