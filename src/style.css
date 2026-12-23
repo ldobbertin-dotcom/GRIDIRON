@@ -1,0 +1,89 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #101a2a;
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+#hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 5;
+  color: white;
+  pointer-events: none;
+}
+
+.brand {
+  text-align: center;
+  padding: 12px;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 5px;
+  text-shadow: 0 2px 10px black;
+}
+
+#scoreboard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  width: min(700px, 95%);
+  padding: 14px 25px;
+  background: rgba(8, 13, 24, 0.92);
+  border-bottom: 3px solid #d5a62e;
+  border-radius: 5px;
+}
+
+.team {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.team span {
+  font-size: 26px;
+  margin-left: 10px;
+}
+
+.game-info {
+  display: flex;
+  gap: 20px;
+  font-weight: bold;
+}
+
+#instructions {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 20px;
+  color: white;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 6px;
+  font-size: 14px;
+  pointer-events: none;
+}
+
+#message {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 40px;
+  font-weight: 900;
+  pointer-events: none;
+  text-shadow: 0 3px 15px black;
+  opacity: 0;
+}
+
